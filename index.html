@@ -20,7 +20,7 @@
                 <li><a href="#sobre">Sobre</a></li>
             </ul>
             <a href="https://wa.me/5579988271075" class="btn-default hide-mobile">Iniciar Projeto</a>
-            <button id="mobile_btn">
+            <button id="mobile_btn" type="button" aria-label="Abrir ou fechar menu" aria-expanded="false" aria-controls="mobile_menu">
                 <i class="fa-solid fa-bars"></i>
             </button>
         </nav>
@@ -130,7 +130,7 @@ Criamos sites que vendem.
                     <!-- Card 2: ALYRA Joias -->
                     <div class="projeto-card">
                         <div class="mockup">
-                            <img src="images/site alyra.png" alt="Mockup ALYRA Joias">
+                            <img src="images/alyra.webp" alt="Mockup ALYRA Joias">
 </div>
                             <div class="projeto-info">
                                 <h3>ALYRA Joias</h3>
@@ -148,7 +148,7 @@ Criamos sites que vendem.
         <section id="sobre" class="section-padding bg-light">
             <div class="container about-flex">
                 <div class="about-img">
-                    <img src="images/PORTIFOLIO (7).png" alt="Equipe Sonder Portfolio" class="about-photo">
+                    <img src="images/equipe.webp" alt="Equipe Sonder Portfolio" class="about-photo">
                 </div>
                 <div class="about-text">
                     <h2 class="section-title">Sobre a <span>Sonder</span></h2>
@@ -169,11 +169,32 @@ Criamos sites que vendem.
                     <div class="social-links-about">
                         <p>NOS ACOMPANHE:</p>
                         <div class="about-icons">
-                            <a href="https://www.instagram.com/sonder.sites/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
-                            <a href="https://wa.me/5579988271075" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                            <a href="https://www.instagram.com/sonder.sites/" target="_blank" rel="noopener" aria-label="Instagram da Sonder"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                            <a href="https://wa.me/5579988271075" target="_blank" rel="noopener" aria-label="WhatsApp da Sonder"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
                         </div>
                     </div>
                 </div>
+            </div>
+        </section>
+    <section id="contato" class="section-padding">
+            <div class="container">
+                <h2 class="section-title">Fale com a <span>Sonder</span></h2>
+                <form id="form_contato">
+                    <label for="nome">Seu nome</label>
+                    <input id="nome" type="text" autocomplete="name" maxlength="60" required>
+                    <label for="servico">Serviço</label>
+                    <select id="servico" required>
+                        <option value="">Selecione</option>
+                        <option>E-commerce</option>
+                        <option>Landing page</option>
+                        <option>Site institucional</option>
+                        <option>Outro</option>
+                    </select>
+                    <label for="mensagem">Sobre o seu projeto</label>
+                    <textarea id="mensagem" rows="4" maxlength="500" required></textarea>
+                    <button type="submit" class="btn-default">Enviar pelo WhatsApp</button>
+                    <p>O WhatsApp abre com a mensagem pronta; é só tocar em enviar. O site não armazena esses dados.</p>
+                </form>
             </div>
         </section>
     </main>
