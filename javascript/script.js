@@ -3,11 +3,13 @@ $(document).ready(function() {
     $('#mobile_btn').on('click', function() {
         $('#mobile_menu').slideToggle();
         $(this).find('i').toggleClass('fa-bars fa-xmark');
+        $(this).attr('aria-expanded', $(this).find('i').hasClass('fa-xmark'));
     });
 
     // Fechar menu ao clicar no link
     $('#mobile_nav_list a').on('click', function() {
         $('#mobile_menu').hide();
+        $('#mobile_btn').attr('aria-expanded', false);
         $('#mobile_btn').find('i').addClass('fa-bars').removeClass('fa-xmark');
     });
 
@@ -45,3 +47,11 @@ titulo.style.opacity = 1;
 }, 400);
 
 }, 3000);
+
+// Formulário: monta a mensagem e abre o WhatsApp
+document.getElementById("form_contato").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const v = (id) => document.getElementById(id).value.trim();
+    const texto = `Olá! Sou ${v("nome")}. Tenho interesse em: ${v("servico")}. ${v("mensagem")}`;
+    window.location.href = "https://wa.me/5579988271075?text=" + encodeURIComponent(texto);
+});
