@@ -110,7 +110,7 @@ header {
     display: flex;
     align-items: center;
 
-    background-image: url('../images/SONDER\ FUNDO.jpg');
+    background-image: url('../images/fundo.webp');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -761,3 +761,14 @@ section[id]{scroll-margin-top:80px;}
     #mobile_menu{text-align:center;max-height:calc(100vh - 80px);overflow-y:auto;}
 }
 @media (max-width:768px){.hero::before{background:rgba(0,0,0,.68);}}
+
+/* Contraste */
+.btn-default{background:#C23A29;}
+.categoria,.botao{color:#C23A29;}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #1d4ed8;outline-offset:3px;}
+/* Formulário */
+#form_contato{max-width:560px;margin:0 auto;display:flex;flex-direction:column;gap:8px;}
+#form_contato label{font-weight:600;margin-top:8px;}
+#form_contato input,#form_contato select,#form_contato textarea{font-size:1rem;padding:12px;border:1px solid #767676;border-radius:8px;background:#fff;width:100%;}
+#form_contato button{margin-top:12px;cursor:pointer;font-size:1rem;}
+#form_contato p{font-size:.85rem;text-align:center;}
